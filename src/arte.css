@@ -1,0 +1,31 @@
+#splash{position:fixed;inset:0;z-index:20;background:radial-gradient(circle at 50% 40%,var(--s),var(--f) 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .4s,transform .4s}
+#splash.sai{opacity:0;transform:scale(1.08);pointer-events:none}
+#splash .leitor{width:9rem;margin:0}.trilha{width:min(16rem,70vw);height:8px;border:1px solid var(--l);overflow:hidden}
+.trilha b{display:block;height:100%;background:var(--a);animation:enchendo 2.3s cubic-bezier(.4,0,.3,1) both}@keyframes enchendo{from{width:0}}
+.leitor{position:relative;width:6rem;margin:auto}.leitor::after{content:"";position:absolute;left:-8%;right:-8%;top:0;height:3px;background:var(--v);box-shadow:0 0 12px var(--v);animation:varre 1.5s ease-in-out infinite alternate}
+@keyframes varre{to{top:100%}}
+.digital{display:block;width:100%;fill:none;stroke:var(--m);stroke-width:1.6}
+.cidade{position:fixed;left:0;bottom:0;width:100%;height:24vh;z-index:-1;fill:var(--l);opacity:.4;pointer-events:none}.cidade .luz{fill:#e0a93e;animation:janela 5s steps(1) infinite}.cidade .luz:nth-of-type(3n){animation-delay:-2s}@keyframes janela{70%{opacity:.15}}
+.chuva{position:fixed;inset:0;overflow:hidden;z-index:-1;pointer-events:none}.chuva i{position:absolute;top:-12vh;width:1px;height:9vh;background:linear-gradient(transparent,var(--m));opacity:.3;transform:rotate(8deg);animation:pingo 1.5s linear infinite}
+@keyframes pingo{from{transform:translate(0,0) rotate(8deg)}to{transform:translate(-18vh,125vh) rotate(8deg)}}
+.ic,.mini{width:2rem;height:2rem;flex:none}.ic{fill:none;stroke:var(--v);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.mini{fill:var(--m)}
+.op{display:flex;align-items:center;gap:10px}.op:hover{border-color:var(--m)}
+.ficha{flex-direction:column;text-align:center;padding:14px 8px;background:repeating-linear-gradient(var(--s) 0 13px,var(--l) 13px 14px)}.ficha .mini{width:3.6rem;height:3.6rem;fill:var(--t)}.ficha[aria-pressed=true] .mini{fill:var(--v)}
+.emblema{align-self:center;border:2px dashed var(--l);border-radius:50%;padding:18px}.emblema .ic{width:4rem;height:4rem;display:block}
+.passos{display:flex;gap:6px;font:.8rem "Special Elite",monospace;color:var(--m)}.passos span{flex:1;border-top:4px solid var(--l);padding-top:4px}.passos .feito{border-color:var(--a);color:var(--t)}
+.fita{overflow:hidden;white-space:nowrap;background:var(--a);color:var(--at);font:.8rem "Special Elite",monospace;padding:5px 0;margin:8px -20px;transform:rotate(-2deg)}.fita span{display:inline-block;animation:corre 18s linear infinite}@keyframes corre{to{transform:translateX(-50%)}}
+.aro{position:relative;padding:28px;border-radius:50%;background:radial-gradient(circle,var(--foco),transparent 70%)}.aro::before{content:"";position:absolute;inset:0;border:2px dashed var(--l);border-radius:50%;animation:gira 30s linear infinite}
+.aro::after{content:"";position:absolute;inset:-12px;border-radius:50%;background:linear-gradient(var(--a),var(--a)) top/2px 18px,linear-gradient(var(--a),var(--a)) bottom/2px 18px,linear-gradient(var(--a),var(--a)) left/18px 2px,linear-gradient(var(--a),var(--a)) right/18px 2px;background-repeat:no-repeat}
+.avatar{display:inline-grid;place-items:center;width:36px;height:36px;margin-right:10px;border:2px solid var(--a);border-radius:50%;font-style:normal;font-weight:700}
+.vazio{display:flex;justify-content:center;gap:20px;opacity:.35}.vazio .mini{width:4rem;height:4rem}
+.dossie{position:relative;margin-top:28px;box-shadow:6px 6px 0 #0006}.dossie::before{content:attr(data-aba);position:absolute;bottom:100%;left:-2px;padding:4px 18px;background:var(--s);border:2px solid var(--l);border-bottom:0;border-radius:8px 8px 0 0;font:.85rem "Special Elite",monospace}
+.codigo{width:60%;height:28px;margin-top:16px;background:repeating-linear-gradient(90deg,var(--m) 0 2px,transparent 2px 5px,var(--m) 5px 6px,transparent 6px 11px)}
+.pilha{position:relative;width:11rem;height:8rem}.pilha i{position:absolute;inset:0;display:grid;place-items:center;background:var(--s);border:2px solid var(--l);border-top:14px solid var(--a);transform:rotate(-8deg)}.pilha i+i{transform:rotate(6deg)}.pilha i+i+i{transform:none}.pilha .mini{width:4.5rem;height:4.5rem}
+.radar{position:relative}.radar b{position:absolute;width:10px;height:10px;margin:-5px;border-radius:50%;background:var(--t);animation:ping 3s infinite}@keyframes ping{50%{opacity:.2}}
+.radar b{rotate:0deg}
+.cena{position:relative;height:9rem;display:flex;justify-content:center;align-items:flex-end;overflow:hidden;border-bottom:3px solid var(--l);margin-bottom:12px}.cena .espiao{height:100%}
+.grades{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 24px,var(--m) 24px 30px);animation:cai-grade .5s 1.1s cubic-bezier(.5,0,.7,1.4) backwards}@keyframes cai-grade{from{transform:translateY(-105%)}}
+.fuga .espiao{animation:foge 1.6s 1s ease-in both}@keyframes foge{to{transform:translateX(70%) skewX(-12deg);opacity:.25}}.fuga em{position:absolute;top:10%;left:22%;font:2.6rem "Saira Stencil One",sans-serif;color:var(--v)}.fuga em+em{left:70%;top:35%}
+ol{list-style:none;padding:0;counter-reset:p}ol li{counter-increment:p;display:flex;gap:14px;padding:14px;background:var(--s);border:1px solid var(--l);border-radius:6px}ol li::before{content:counter(p);font:1.7rem "Saira Stencil One",sans-serif;color:var(--v)}
+dd{border-left:3px solid var(--a);padding-left:10px}
+@media(prefers-reduced-motion:reduce){.chuva,.leitor::after{display:none}.radar b{opacity:1}}
