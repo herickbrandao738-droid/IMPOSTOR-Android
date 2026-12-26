@@ -1,0 +1,11 @@
+{
+  "appId": "com.herick.impostor",
+  "appName": "IMPOSTOR",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}

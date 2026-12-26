@@ -1,0 +1,38 @@
+IMPOSTOR - PROJETO ANDROID (CAPACITOR)
+====================================
+
+O que está pronto:
+- O jogo original compilado em www/index.html, sem reescrever regras ou telas.
+- Banco de palavras incorporado ao HTML, então as partidas funcionam sem internet.
+- Ícone próprio do IMPOSTOR em assets/icon-only.png e ícones web em www/.
+- Configuração Capacitor: com.herick.impostor.
+- Script para preparar e abrir o projeto Android.
+
+IMPORTANTE: este pacote é o projeto-fonte Android preparado, não um APK já compilado.
+A compilação final precisa ser feita em um computador com Android Studio e Android SDK.
+
+COMO GERAR O APK NO WINDOWS:
+1. Instale Node.js LTS e Android Studio.
+2. Extraia a pasta IMPOSTOR-Android.
+3. Dê duplo clique em scripts\gerar-android.bat.
+4. Aguarde a instalação das dependências e a abertura do Android Studio.
+5. No Android Studio, aguarde a sincronização do Gradle.
+6. Para gerar APK de teste: Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. O Android Studio mostrará o caminho do APK gerado.
+
+PARA USAR OFFLINE:
+- O jogo e o banco de palavras ficam empacotados no aplicativo.
+- A internet não é necessária para iniciar partidas ou sortear palavras.
+- As fontes externas do Google podem usar fontes substitutas quando não houver internet;
+  o layout, as regras e o conteúdo do jogo permanecem disponíveis.
+
+IDENTIDADE DO APP:
+- Nome: IMPOSTOR
+- ID Android: com.herick.impostor
+- Cor principal/fundo: identidade escura original
+
+TESTES DO PROJETO ORIGINAL: 5/5 aprovados antes da preparação Android.
+
+
+COMPILAR PELO CELULAR:
+Consulte COMO-GERAR-APK-PELO-CELULAR.txt para enviar o projeto ao GitHub e baixar o APK gerado automaticamente.

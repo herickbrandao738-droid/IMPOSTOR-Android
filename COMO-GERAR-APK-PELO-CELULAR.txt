@@ -1,0 +1,35 @@
+COMO GERAR O APK USANDO APENAS O CELULAR
+========================================
+
+1. Entre em https://github.com e faça login.
+2. Toque no + e escolha New repository.
+3. Nome sugerido: IMPOSTOR-Android
+4. Marque Public (ou mantenha Private, se preferir) e crie o repositório.
+5. Na página do repositório, escolha Add file > Upload files.
+6. Extraia este ZIP no celular antes de enviar. Envie o CONTEÚDO da pasta
+   IMPOSTOR-Android para a raiz do repositório, incluindo a pasta oculta
+   .github. O arquivo .github/workflows/android-apk.yml é essencial.
+   Se o site móvel não permitir enviar pastas, use o navegador em modo
+   "Versão para computador" ou o app GitHub com uma ferramenta de upload
+   que preserve a estrutura de pastas.
+7. Faça Commit changes.
+8. Abra a aba Actions do repositório.
+9. Se aparecer a confirmação para permitir workflows, autorize.
+10. Abra "Gerar APK Android" e acompanhe a execução. Aguarde ficar verde
+    (Success).
+11. Abra a execução concluída e vá até Artifacts.
+12. Baixe IMPOSTOR-APK-debug.zip e extraia. Dentro estará app-debug.apk.
+13. Toque no APK para instalar. O Android pode pedir autorização para
+    instalar apps dessa fonte; só autorize se você estiver no seu próprio
+    repositório e a compilação tiver terminado com sucesso.
+
+PARA GERAR NOVAMENTE:
+- Faça alterações e commit na branch main/master, ou
+- Actions > Gerar APK Android > Run workflow.
+
+OBSERVAÇÕES:
+- O APK é uma versão de teste (debug), adequada para instalar e testar,
+  não uma versão assinada para publicação na Play Store.
+- O jogo está empacotado localmente para funcionar sem internet.
+- Não compartilhe publicamente dados pessoais ou chaves. Este projeto não
+  precisa de secrets para gerar o APK de teste.
