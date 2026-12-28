@@ -29,3 +29,5 @@
 ol{list-style:none;padding:0;counter-reset:p}ol li{counter-increment:p;display:flex;gap:14px;padding:14px;background:var(--s);border:1px solid var(--l);border-radius:6px}ol li::before{content:counter(p);font:1.7rem "Saira Stencil One",sans-serif;color:var(--v)}
 dd{border-left:3px solid var(--a);padding-left:10px}
 @media(prefers-reduced-motion:reduce){.chuva,.leitor::after{display:none}.radar b{opacity:1}}
+.emblema.varios{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;border-radius:12px;padding:14px}.emblema.varios .ic{width:2rem;height:2rem}
+.entra .comeca{animation:carimbo .4s .7s backwards}
