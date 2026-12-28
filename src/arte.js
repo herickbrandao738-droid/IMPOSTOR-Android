@@ -24,12 +24,12 @@ function enfeitar(v){
  if(v==='players'){todos('li span').forEach(s=>{const i=document.createElement('i');i.className='avatar';i.setAttribute('aria-hidden','true');i.textContent=[...s.textContent][0].toLocaleUpperCase('pt-BR');s.prepend(i)});
   if(!jogadores.length)por(q('ul'),'beforebegin',`<div class="vazio" aria-hidden="true">${mini.repeat(3)}</div>`)}
  if(v==='theme')todos('[data-a=tema]').forEach(x=>por(x,'afterbegin',icone(x.dataset.v)));
- if(v==='config')por(todos('h2')[1],'beforebegin',`<div class="emblema">${icone(tema)}</div>`);
+ if(v==='config')por(todos('h2')[1],'beforebegin',`<div class="emblema${escolhidos.length>1?' varios':''}">${escolhidos.map(icone).join('')}</div>`);
  if(v==='turno'){const c=q('.carta');c.classList.add('dossie');c.dataset.aba='Arquivo '+(r.atual+1);
   if(r.fase==='oculto')por(q('.carta h1'),'beforebegin',`<div class="leitor">${digital()}</div>`);
   else por(c,'beforeend','<div class="codigo" aria-hidden="true"></div>')}
  if(v==='prontos')por(q('.centro'),'afterbegin',`<div class="pilha" aria-hidden="true"><i></i><i></i><i>${mini}</i></div>`);
- if(v==='discussao')por(q('.radar'),'beforeend',varios(r.jogadores.length,i=>{const a=i/r.jogadores.length*6.283;return `<b style="left:${50+36*Math.cos(a)}%;top:${50+36*Math.sin(a)}%;animation-delay:${i*.23}s"></b>`}));
+ if(v==='discussao')por(q('.radar'),'beforeend',varios(Math.min(r.jogadores.length,24),i=>{const a=i/Math.min(r.jogadores.length,24)*6.283;return `<b style="left:${50+36*Math.cos(a)}%;top:${50+36*Math.sin(a)}%;animation-delay:${i*.23}s"></b>`}));
  if(v==='votacao')todos('[data-a=voto]').forEach(x=>{x.classList.add('ficha');por(x,'afterbegin',mini)});
  if(v==='resultado'){const ok=L.acertou(r);por(q('.veredito'),'beforebegin',`<div class="cena ${ok?'preso':'fuga'}" aria-hidden="true">${espiao}${ok?'<div class="grades"></div>':'<em>?</em><em>?</em>'}</div>`)}
 }
